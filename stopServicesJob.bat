@@ -12,4 +12,4 @@ set redColour=%ESC%[31m
 set greenColour=%ESC%[32m
 set endColour=%ESC%[0m
 
-sudo sc stop "AWS VPN Client OpenVPN Service" && sudo sc stop W3SVC && echo %greenColour%"Servicios detenidos correctamente!"%endColour% || echo %redColour%"Ocurrió un error iniciando los servicios"%endColour%
+sudo sc stop "AWS VPN Client Service" && sudo sc stop W3SVC && echo %greenColour%"Servicios detenidos correctamente!"%endColour% || echo %redColour%"Ocurrió un error iniciando los servicios"%endColour%
